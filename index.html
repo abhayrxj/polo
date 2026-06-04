@@ -7,6 +7,70 @@
     <title>polo</title>
   </head>
   <body>
+    
+     <header>
+        <div class="container">
+            <h1>Online Juice Store</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Cart</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="container">
+        <section id="products">
+            <h2>Available Juice</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 
+                        md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="product">
+                    <img 
+                    src="grapes.png" alt="grapes juice" />
+                    <p>$2.00</p>
+                    <button onclick="addToCart('Salt', 2.00)">
+                          Add to Cart
+                      </button>
+                </div>
+                <div class="product">
+                    <img 
+                    src=
+"apple.png" alt="apple juice" />
+
+                    <h3>Apple Juice</h3>
+                    <p>$5.00</p>
+                    <button onclick="addToCart('Apple', 5.00)">
+                          Add to Cart
+                      </button>
+                </div>
+                <div class="product">
+                    <img src=
+"orange.png" alt="orange juice" />
+                    <p>$4.00</p>
+                    <button onclick="addToCart('Orange', 4.00)">
+                          Add to Cart
+                      </button>
+                </div>
+                <div class="product">
+                    <img src=
+"banana.png"  alt="Banana Shake">
+                    <h3>Banana Shake</h3>
+                    <p>$8.00</p>
+                    <button onclick="addToCart('Oil', 8.00)">
+                          Add to Cart
+                      </button>
+                </div>
+            </div>
+        </section>
+        <aside id="cart">
+            <h2>Order Know</h2>
+            <ul id="cart-items">
+            </ul>
+            <button id="buy-button" onclick="checkout()">Buy</button>
+        </aside>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
     <script type="text/javascript">
